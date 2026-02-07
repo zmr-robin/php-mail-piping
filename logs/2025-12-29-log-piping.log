@@ -1,0 +1,70 @@
+[2025-12-29 | 17:07:33] ---
+[2025-12-29 | 17:07:33] Received data from mailserver
+[2025-12-29 | 17:07:33] User email adress found: zimmer@zmro.de
+[2025-12-29 | 17:07:33] Found subject: Fehler mit Computer
+[2025-12-29 | 17:07:33] Found body, length: 132
+[2025-12-29 | 17:07:35] Failed connection to database. Please make sure the mysql database service is running.
+[2025-12-29 | 17:09:36] ---
+[2025-12-29 | 17:09:36] Received data from mailserver
+[2025-12-29 | 17:09:36] User email adress found: zimmer@zmro.de
+[2025-12-29 | 17:09:36] Found subject: Fehler mit Computer
+[2025-12-29 | 17:09:36] Found body, length: 132
+[2025-12-29 | 17:09:38] Failed connection to database. Please make sure the mysql database service is running.
+[2025-12-29 | 17:17:53] ---
+[2025-12-29 | 17:17:53] Received data from mailserver
+[2025-12-29 | 17:17:53] User email adress found: zimmer@zmro.de
+[2025-12-29 | 17:17:53] Found subject: Fehler mit Computer
+[2025-12-29 | 17:17:53] Found body, length: 132
+[2025-12-29 | 17:17:53] Failed connection to database. Please make sure the mysql database service is running.
+[2025-12-29 | 17:17:55] ---
+[2025-12-29 | 17:17:55] Received data from mailserver
+[2025-12-29 | 17:17:55] User email adress found: zimmer@zmro.de
+[2025-12-29 | 17:17:55] Found subject: Fehler mit Computer
+[2025-12-29 | 17:17:55] Found body, length: 132
+[2025-12-29 | 17:17:55] Failed connection to database. Please make sure the mysql database service is running.
+[2025-12-29 | 17:17:56] ---
+[2025-12-29 | 17:17:56] Received data from mailserver
+[2025-12-29 | 17:17:56] User email adress found: zimmer@zmro.de
+[2025-12-29 | 17:17:56] Found subject: Fehler mit Computer
+[2025-12-29 | 17:17:56] Found body, length: 132
+[2025-12-29 | 17:17:56] Failed connection to database. Please make sure the mysql database service is running.
+[2025-12-29 | 17:17:58] ---
+[2025-12-29 | 17:17:58] Received data from mailserver
+[2025-12-29 | 17:17:58] User email adress found: zimmer@zmro.de
+[2025-12-29 | 17:17:58] Found subject: Fehler mit Computer
+[2025-12-29 | 17:17:58] Found body, length: 132
+[2025-12-29 | 17:17:58] Failed connection to database. Please make sure the mysql database service is running.
+[2025-12-29 | 17:21:32] ---
+[2025-12-29 | 17:21:32] Received data from mailserver
+[2025-12-29 | 17:21:32] User email adress found: zimmer@zmro.de
+[2025-12-29 | 17:21:32] Found subject: Fehler mit Computer
+[2025-12-29 | 17:21:32] Found body, length: 132
+[2025-12-29 | 17:21:32] Failed connection to database. Please make sure the mysql database service is running.
+[2025-12-29 | 17:23:49] ---
+[2025-12-29 | 17:23:49] Received data from mailserver
+[2025-12-29 | 17:23:49] User email adress found: zimmer@zmro.de
+[2025-12-29 | 17:23:49] Found subject: Fehler mit Computer
+[2025-12-29 | 17:23:49] Found body, length: 132
+[2025-12-29 | 17:23:49] Successfully connected to mysql databse.
+[2025-12-29 | 17:52:02] ---
+[2025-12-29 | 17:52:02] Received data from mailserver
+[2025-12-29 | 17:52:02] User email adress found: zimmer@zmro.de
+[2025-12-29 | 17:52:02] Found subject: Fehler mit Computer
+[2025-12-29 | 17:52:02] Found body, length: 132
+[2025-12-29 | 17:52:02] Successfully connected to mysql databse.
+[2025-12-29 | 17:56:49] ---
+[2025-12-29 | 17:56:49] Received data from mailserver
+[2025-12-29 | 17:56:49] User email adress found: zimmer@zmro.de
+[2025-12-29 | 17:56:49] Found subject: Fehler mit Computer
+[2025-12-29 | 17:56:49] Found body, length: 132
+[2025-12-29 | 17:56:49] Successfully connected to mysql databse.
+[2025-12-29 | 17:56:49] New ticket with ID 1 created.
+[2025-12-29 | 17:56:49] Found the ticket ID in database.
+[2025-12-29 | 17:56:50] Auto response sent.
+[2025-12-29 | 17:56:50] ---
+[2025-12-29 | 22:27:45] ---
+[2025-12-29 | 22:27:45] Received data from mailserver
+[2025-12-29 | 22:27:45] User email adress found: zimmer@zmro.de
+[2025-12-29 | 22:27:45] Found subject: Fehler mit Computer
+[2025-12-29 | 22:27:45] Found body, length: 132
+[2025-12-29 | 22:27:45] Failed connection to database. Please make sure the mysql database service is running.
